@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>@hou_enj/illustration</title>
+
+  <meta property="og:title" content="苞 イラストギャラリー">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hou-gallery.pages.dev/">
+  <meta property="og:image" content="https://hou-gallery.pages.dev/images/1%20(18).jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EPCH9WHLQJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-EPCH9WHLQJ');
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">@hou_enj/illustration</div>
+    <div class="icons">
+      <a href="https://x.com/hou_enj" target="_blank" rel="noopener">X</a>
+      <a href="mailto:hou.ekaki@gmail.com">Mail</a>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="about">
+      苞(@hou_enj)の創作や版権物をまとめたイラストサイトです。<br>
+      画像の無断転載 / 自作発言 / AI学習は禁止とします。<br>
+      版権物に関しましては、ご本人様・作者様・関係者様とは一切関係ありません。<br><br>
+      御用がありましたら右上のメールよりご連絡下さい。<br>
+      ご意見・ご感想は下記よりお願いします。
+      <div>
+        <a class="btn" href="https://marshmallow-qa.com/8slmrixz9ktivo5?t=Q65D9f&utm_medium=url_text&utm_source=promotion" target="_blank" rel="noopener">マシュマロ</a>
+      </div>
+    </div>
+
+    <div id="msg"></div>
+    <div id="carousel" class="carousel"></div>
+  </div>
+
+  <div id="modal" class="modal" aria-hidden="true">
+    <button id="close" class="close-btn" aria-label="close">×</button>
+
+    <div class="modal-inner">
+      <img id="modal-img" class="modal-content" alt="">
+
+      <div id="reaction-bar" class="reaction-bar">
+        <div id="reactions-container" class="reactions-container"></div>
+
+        <button id="share-btn" class="share-btn" type="button">
+          <span class="share-x">Xへ共有</span>
+        </button>
+      </div>
+    </div>
+
+    <button class="nav prev" id="prev" type="button" aria-label="prev">‹</button>
+    <button class="nav next" id="next" type="button" aria-label="next">›</button>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
